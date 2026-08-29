@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Syed Jalal Ali Kazmi | Frontend Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assests/css/index.css" />
+</head>
+<body>
+
+  <div class="noise-overlay"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="logo"><span class="bracket">&lt;</span>Jalal ALI<span class="bracket">/&gt;</span><a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a class="nav-link active" href="#home"><span>01</span> home</a></li>
+        <li><a class="nav-link" href="#about"><span>02</span> about</a></li>
+        <li><a class="nav-link" href="#skills"><span>03</span> skills</a></li>
+        <li><a class="nav-link" href="#projects"><span>04</span> projects</a></li>
+        <li><a class="nav-link" href="#contact"><span>05</span> contact</a></li>
+      </ul>
+      <a class="nav-cta" href="#contact">let's talk <span>↗</span></a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-grid">
+
+        <!-- PROFILE PHOTO — CENTERED AT TOP -->
+        <div class="hero-badge hero-profile-top">
+          <div class="profile-orbit orbit-one"></div>
+          <div class="profile-orbit orbit-two"></div>
+
+          <div class="id-card" id="idCard">
+            <div class="id-card-header">
+              <span class="id-card-org"><span class="bracket">&lt;</span>JALAL.DEV<span class="bracket">/&gt;</span></span>
+              <span class="id-card-chip"></span>
+            </div>
+
+            <div class="id-photo-frame">
+              <img src="./assests/images/WhatsApp Image 2026-08-29 at 10.45.35 AM.jpeg" alt="Syed Jalal Ali Kazmi" class="id-photo" id="profilePhoto">
+              <div class="id-photo-fallback" id="photoFallback">SJ</div>
+              <div class="scan-line"></div>
+            </div>
+
+            <div class="id-card-info">
+              <h3 class="id-name">Syed Jalal Ali Kazmi</h3>
+              <p class="id-role">Frontend Developer <span class="name-dot">•</span> UI Builder</p>
+            </div>
+          </div>
+
+          <div class="profile-status"><span class="status-dot"></span> Available for projects</div>
+        </div>
+
+        <!-- INTRODUCTION BELOW PHOTO -->
+        <div class="hero-text">
+          <p class="eyebrow">// hello world, i'm</p>
+
+          <h1 class="hero-name glitch" data-text="Syed Jalal Ali Kazmi">
+            Syed Jalal<br>Ali Kazmi
+          </h1>
+
+          <h2 class="hero-role">
+            <span class="typed" id="typedText"></span><span class="cursor">|</span>
+          </h2>
+
+          <p class="hero-desc">
+            16-year-old frontend developer building clean, fast, and responsive
+            interfaces with HTML, CSS and JavaScript. Currently sharpening my
+            craft, one component at a time.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">view projects</a>
+            <a href="#contact" class="btn btn-ghost">get in touch</a>
+          </div>
+        </div>
+
+      </div>
+
+      <a href="#about" class="scroll-hint" aria-label="Scroll down">
+        <span class="scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <p class="section-eyebrow">// 02. about</p>
+      <h2 class="section-title">A bit about me</h2>
+      <div class="about-grid">
+        <p class="about-text">
+          I'm Syed Jalal Ali Kazmi, a 16-year-old frontend developer who enjoys
+          turning ideas into interfaces people actually enjoy using. My toolkit
+          is built on the fundamentals — <strong>HTML</strong> for structure,
+          <strong>CSS</strong> for design, and <strong>JavaScript</strong> for
+          behavior — and I'm using every project as a chance to get sharper
+          with all three.
+        </p>
+        <p class="about-text">
+          I care about clean layouts, readable code, and details that make a
+          site feel finished rather than just functional. This portfolio itself
+          is one of my projects — built from scratch with plain HTML, CSS and
+          JavaScript, no frameworks.
+        </p>
+        <div class="about-stats">
+          <div class="stat-card">
+            <span class="stat-number">16</span>
+            <span class="stat-label">years old</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">3</span>
+            <span class="stat-label">core languages</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">frontend focused</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <p class="section-eyebrow">// 03. skills</p>
+      <h2 class="section-title">Tools I build with</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon-row">
+            <span class="skill-icon html-icon">&lt;/&gt;</span>
+            <span class="skill-level">advanced</span>
+          </div>
+          <h3>HTML</h3>
+          <p>Semantic, accessible markup as the foundation of every page I build.</p>
+          <div class="skill-bar"><div class="skill-bar-fill" style="width: 90%;"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon-row">
+            <span class="skill-icon css-icon">#</span>
+            <span class="skill-level">advanced</span>
+          </div>
+          <h3>CSS</h3>
+          <p>Responsive layouts, animations, and design systems from scratch.</p>
+          <div class="skill-bar"><div class="skill-bar-fill" style="width: 85%;"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon-row">
+            <span class="skill-icon js-icon">{ }</span>
+            <span class="skill-level">intermediate</span>
+          </div>
+          <h3>JavaScript</h3>
+          <p>Interactive UI, DOM manipulation, and logic that brings pages to life.</p>
+          <div class="skill-bar"><div class="skill-bar-fill" style="width: 75%;"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <p class="section-eyebrow">// 04. projects</p>
+      <h2 class="section-title">Things I've built</h2>
+      <p class="section-note" id="projectsNote">
+        Project cards will show up here — send me the details and I'll drop them right in.
+      </p>
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Placeholder project cards - replaced automatically by projects data below -->
+        <article class="project-card placeholder-card">
+          <div class="project-card-top">
+            <span class="project-index">01</span>
+            <span class="project-status">coming soon</span>
+          </div>
+          <h3>Your first project</h3>
+          <p>Send me your Vercel link, project name and a short description — I'll add it here.</p>
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JS</span>
+          </div>
+        </article>
+        <article class="project-card placeholder-card">
+          <div class="project-card-top">
+            <span class="project-index">02</span>
+            <span class="project-status">coming soon</span>
+          </div>
+          <h3>Your second project</h3>
+          <p>More slots open — this grid grows as you add more work.</p>
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JS</span>
+          </div>
+        </article>
+        <article class="project-card placeholder-card">
+          <div class="project-card-top">
+            <span class="project-index">03</span>
+            <span class="project-status">coming soon</span>
+          </div>
+          <h3>Your third project</h3>
+          <p>Live demo links from Vercel will turn these into "view live" cards.</p>
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JS</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+      <p class="section-eyebrow">// 05. contact</p>
+      <h2 class="section-title">Let's build something</h2>
+      <p class="contact-text">
+        I'm open to frontend projects, internships, and collaborations.
+        The easiest way to reach me is below.
+      </p>
+      <div class="contact-links">
+        <a href="mailto:your.email@example.com" class="contact-link">
+          <span class="contact-label">email</span>
+          <span class="contact-value">jalaali582@gmail.com</span>
+        </a>
+        <a href="https://github.com/jalalali570" target="_blank" rel="noopener" class="contact-link">
+          <span class="contact-label">github</span>
+          <span class="contact-value">github.com/jalalali570</span>
+        </a>
+        <a href="https://contact-number" target="_blank" rel="noopener" class="contact-link">
+          <span class="contact-label">contact number</span>
+          <span class="contact-value">03319437814</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>designed &amp; built by Syed Jalal Ali Kazmi <span class="footer-dot">&middot;</span> <span id="year"></span></p>
+  </footer>
+
+  <script>
+// ===== Typing effect for the role line =====
+const roles = [
+  "Frontend Developer",
+  "HTML & CSS Enthusiast",
+  "JavaScript Learner",
+  "UI Builder"
+];
+
+const typedEl = document.getElementById("typedText");
+let roleIndex = 0;
+let charIndex = 0;
+let deleting = false;
+
+function typeLoop() {
+  const current = roles[roleIndex];
+
+  if (!deleting) {
+    charIndex++;
+    typedEl.textContent = current.slice(0, charIndex);
+    if (charIndex === current.length) {
+      deleting = true;
+      setTimeout(typeLoop, 1400);
+      return;
+    }
+  } else {
+    charIndex--;
+    typedEl.textContent = current.slice(0, charIndex);
+    if (charIndex === 0) {
+      deleting = false;
+      roleIndex = (roleIndex + 1) % roles.length;
+    }
+  }
+
+  setTimeout(typeLoop, deleting ? 40 : 80);
+}
+
+typeLoop();
+
+// ===== Mobile nav toggle =====
+const navToggle = document.getElementById("navToggle");
+const navLinks = document.getElementById("navLinks");
+
+navToggle.addEventListener("click", () => {
+  navLinks.classList.toggle("open");
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => navLinks.classList.remove("open"));
+});
+
+// ===== Profile photo fallback =====
+// If profile.jpg hasn't been added yet (or fails to load), show initials instead.
+const profilePhoto = document.getElementById("profilePhoto");
+const photoFrame = profilePhoto ? profilePhoto.closest(".id-photo-frame") : null;
+
+if (profilePhoto && photoFrame) {
+  profilePhoto.addEventListener("error", () => {
+    profilePhoto.classList.add("hidden");
+    photoFrame.classList.add("no-photo");
+  });
+}
+
+// ===== Cursor glow (desktop only) =====
+const cursorGlow = document.getElementById("cursorGlow");
+if (cursorGlow && window.matchMedia("(pointer: fine)").matches) {
+  window.addEventListener("mousemove", (e) => {
+    cursorGlow.style.transform = `translate(${e.clientX}px, ${e.clientY}px) translate(-50%, -50%)`;
+  });
+}
+
+// ===== ID card tilt on mouse move =====
+const idCard = document.getElementById("idCard");
+if (idCard && window.matchMedia("(pointer: fine)").matches) {
+  const badgeArea = idCard.closest(".hero-badge");
+
+  badgeArea.addEventListener("mousemove", (e) => {
+    const rect = idCard.getBoundingClientRect();
+    const x = (e.clientX - rect.left) / rect.width - 0.5;
+    const y = (e.clientY - rect.top) / rect.height - 0.5;
+    idCard.style.transform = `rotate(-3deg) rotateY(${x * 14}deg) rotateX(${-y * 14}deg)`;
+  });
+
+  badgeArea.addEventListener("mouseleave", () => {
+    idCard.style.transform = "rotate(-3deg)";
+  });
+}
+
+// ===== Active navigation link while scrolling =====
+const sections = [...document.querySelectorAll("main section[id]")];
+const navItems = [...document.querySelectorAll(".nav-link")];
+
+const setActiveNav = () => {
+  const scrollPoint = window.scrollY + 180;
+  let current = sections[0]?.id || "home";
+
+  sections.forEach(section => {
+    if (scrollPoint >= section.offsetTop) current = section.id;
+  });
+
+  navItems.forEach(link => {
+    link.classList.toggle("active", link.getAttribute("href") === `#${current}`);
+  });
+};
+
+window.addEventListener("scroll", setActiveNav, { passive: true });
+setActiveNav();
+
+// ===== Footer year =====
+document.getElementById("year").textContent = new Date().getFullYear();
+
+// =========================================================
+// PROJECTS DATA
+// Add your real projects here. Each one will automatically
+// replace the placeholder cards in the Projects section.
+//
+// Example:
+// {
+//   name: "My Weather App",
+//   description: "A weather app that shows live forecasts by city.",
+//   tags: ["HTML", "CSS", "JavaScript"],
+//   link: "https://your-project.vercel.app"
+// }
+// =========================================================
+const projects = [
+  {
+    name: "J.TECH / JALAL PC",
+    description: "A gaming hardware e-commerce storefront with laptop, PC, and GPU catalogs, category filtering, cart, and wishlist — built with HTML, CSS and JavaScript.",
+    tags: ["HTML", "CSS", "JavaScript", "E-commerce"],
+    link: "https://j-tech-eight.vercel.app/"
+  },
+  {
+    name: "JALAL Atelier",
+    description: "A luxury fragrance e-commerce site with an editorial hero, curated product collections, cart and wishlist functionality — built with HTML, CSS and JavaScript.",
+    tags: ["HTML", "CSS", "JavaScript", "E-commerce"],
+    link: "https://jalal-atelier.vercel.app/"
+  },
+];
+
+const projectsGrid = document.getElementById("projectsGrid");
+const projectsNote = document.getElementById("projectsNote");
+
+if (projects.length > 0) {
+  projectsGrid.innerHTML = "";
+  projectsNote.style.display = "none";
+
+  projects.forEach((project, i) => {
+    const card = document.createElement("article");
+    card.className = "project-card";
+
+    const tagsHTML = (project.tags || [])
+      .map(tag => `<span class="tag">${tag}</span>`)
+      .join("");
+
+    let domain = "";
+    try {
+      domain = project.link ? new URL(project.link).hostname : "";
+    } catch (e) {
+      domain = project.link || "";
+    }
+
+    const previewHTML = project.link ? `
+      <div class="project-preview">
+        <div class="project-preview-bar">
+          <span class="preview-dot"></span>
+          <span class="preview-dot"></span>
+          <span class="preview-dot"></span>
+          <span class="preview-url">${domain}</span>
+        </div>
+        <iframe src="${project.link}" loading="lazy" title="${project.name} live preview"></iframe>
+      </div>
+    ` : "";
+
+    card.innerHTML = `
+      ${previewHTML}
+      <div class="project-card-body">
+        <div class="project-card-top">
+          <span class="project-index">${String(i + 1).padStart(2, "0")}</span>
+          <span class="project-status">live</span>
+        </div>
+        <h3>${project.name}</h3>
+        <p>${project.description}</p>
+        <div class="project-tags">${tagsHTML}</div>
+        ${project.link ? `<a class="project-link" href="${project.link}" target="_blank" rel="noopener">view live &rarr;</a>` : ""}
+      </div>
+    `;
+
+    projectsGrid.appendChild(card);
+  });
+}
+
+// ===== Navbar background on scroll =====
+const navbar = document.getElementById("navbar");
+window.addEventListener("scroll", () => {
+  if (window.scrollY > 20) {
+    navbar.style.borderBottomColor = "var(--border-strong)";
+  } else {
+    navbar.style.borderBottomColor = "var(--border)";
+  }
+});
+  </script>
+</body>
+</html>
